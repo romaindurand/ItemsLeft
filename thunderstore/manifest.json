@@ -1,6 +1,6 @@
 {
   "name": "ItemsLeft",
-  "version_number": "1.0.0",
+  "version_number": "1.0.1",
   "website_url": "",
   "description": "Shows carried/required material counts (e.g. 3/5) in Valheim's build panel with the hammer, cultivator, hoe, and other building tools.",
   "dependencies": ["denikson-BepInExPack_Valheim-5.4.2360"]
