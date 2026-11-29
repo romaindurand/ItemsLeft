@@ -4,6 +4,16 @@ ItemsLeft shows how many materials you're carrying and how many you need under e
 
 Equip the Hammer, Cultivator, Hoe, or any other tool that uses Valheim's build panel. The counts update as you select or hover over a build piece and as your inventory changes.
 
+## Screenshots
+
+**Planting a carrot.** The Cultivator shows 66 seeds carried and one required.
+
+![Cultivator panel for Carrot showing a seed count of 66/1](https://raw.githubusercontent.com/romaindurand/ItemsLeft/main/docs/screenshots/cultivator-carrot.png)
+
+**Building a campfire.** The Hammer shows enough wood and highlights the missing stone in red.
+
+![Campfire requirements showing 0/5 Stone in red and 2/2 Wood](https://raw.githubusercontent.com/romaindurand/ItemsLeft/main/docs/screenshots/hammer-campfire.png)
+
 ## Installation
 
 Install BepInExPack Valheim in your profile, then import the ZIP through **Settings → Import local mod** in your mod manager. To install manually, copy `ItemsLeft.dll` to `BepInEx/plugins/ItemsLeft/`. Restart Valheim after installation.
