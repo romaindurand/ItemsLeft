@@ -1,0 +1,7 @@
+{
+  "name": "ItemsLeft",
+  "version_number": "1.0.0",
+  "website_url": "",
+  "description": "Shows how many materials you carry versus how many you need in Valheim's build HUD, including the hammer, cultivator and hoe.",
+  "dependencies": ["denikson-BepInExPack_Valheim-5.4.2360"]
+}
