@@ -1,13 +1,17 @@
 # ItemsLeft
 
-ItemsLeft affiche les quantités au format `possédé/demandé` sous les icônes de matériaux dans la fiche de construction de Valheim. Par exemple, si tu as 31 pierres et 3 noyaux de Surtling, le four à charbon affiche `31/20` pour la pierre et `3/5` pour les noyaux.
+ItemsLeft shows how many materials you're carrying and how many you need under each material icon in Valheim's build panel. If you're carrying 31 Stone and 3 Surtling Cores, the Charcoal Kiln shows `31/20` for Stone and `3/5` for Surtling Cores.
 
-Équipe le marteau, le cultivateur, la houe ou un autre outil utilisant le menu de construction de Valheim. Le compteur suit la pièce sélectionnée ou survolée dans le menu et se met à jour avec ton inventaire. Il compte les matériaux que tu transportes.
+Equip the Hammer, Cultivator, Hoe, or any other tool that uses Valheim's build panel. The counts update as you select or hover over a build piece and as your inventory changes.
 
 ## Installation
 
-Installe BepInExPack Valheim sur ton profil puis importe le ZIP via **Settings → Import local mod** dans ton gestionnaire de mods. Pour une installation manuelle, copie `ItemsLeft.dll` dans `BepInEx/plugins/ItemsLeft/`. Redémarre Valheim après l'installation.
+Install BepInExPack Valheim in your profile, then import the ZIP through **Settings → Import local mod** in your mod manager. To install manually, copy `ItemsLeft.dll` to `BepInEx/plugins/ItemsLeft/`. Restart Valheim after installation.
 
-## Compilation
+## Building from source
 
-Définis `VALHEIM_DIR` sur le dossier du jeu et `BEPINEX_DIR` sur le dossier BepInEx du profil à utiliser. Lance `make build` pour compiler, `make` pour compiler et copier la DLL dans le profil, ou `make package` pour créer le ZIP Thunderstore dans `dist/`.
+Set `VALHEIM_DIR` to the game folder and `BEPINEX_DIR` to your profile's BepInEx folder.
+
+- `make build` compiles the plugin.
+- `make` compiles the plugin and copies the DLL to your profile.
+- `make package` creates the Thunderstore ZIP in `dist/`.
