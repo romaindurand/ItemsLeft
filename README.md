@@ -25,3 +25,4 @@ Set `VALHEIM_DIR` to the game folder and `BEPINEX_DIR` to your profile's BepInEx
 - `make build` compiles the plugin.
 - `make` compiles the plugin and copies the DLL to your profile.
 - `make package` creates the Thunderstore ZIP in `dist/`.
+- Run `make publish` with `tcli` installed and your Thunderstore service account token set as `TCLI_AUTH_TOKEN`. The command builds, verifies, and uploads the ZIP using the destinations in `thunderstore.toml`. [Thunderstore CLI authentication](https://github.com/thunderstore-io/thunderstore-cli/wiki#authentication)
